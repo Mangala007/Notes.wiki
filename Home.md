@@ -109,7 +109,7 @@ and<br data-start="3646" data-end="3649">
 </body>
 </html>
 
-4. Combined Use: sudo su 🌀
+Combined Use: sudo su
 
 This command combines both sudo & su.
 
