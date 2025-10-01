@@ -1,3 +1,14 @@
+
+[Linux commands (1).pdf](https://github.com/user-attachments/files/22642468/Linux.commands.1.pdf)
+[Commands_Linux.txt](https://github.com/user-attachments/files/22642477/Commands_Linux.txt)
+[Devops.txt](https://github.com/user-attachments/files/22642478/Devops.txt)
+[Docker.txt](https://github.com/user-attachments/files/22642479/Docker.txt)
+[Git & Git Hub.txt](https://github.com/user-attachments/files/22642480/Git.Git.Hub.txt)
+[Jenkins.txt](https://github.com/user-attachments/files/22642482/Jenkins.txt)
+[Kubernetes.txt](https://github.com/user-attachments/files/22642483/Kubernetes.txt)
+[Linux commands (1).pdf](https://github.com/user-attachments/files/22642485/Linux.commands.1.pdf)
+[LINUX.txt](https://github.com/user-attachments/files/22642486/LINUX.txt)
+[Linux_Commands_Complete_Guide.pdf](https://github.com/user-attachments/files/22642487/Linux_Commands_Complete_Guide.pdf)
 Linux Architecture + Commands
 1. Hardware Layer
 
